@@ -85,7 +85,7 @@ Deploy configuration lives in `deploy/`. Production Compose: [`docker-compose.pr
 
 | Layer | Technologies |
 |-------|----------------|
-| **Runtime** | Python **3.14**, Django **6.0.8**, Gunicorn (prod) |
+| **Runtime** | Python **3.14**, Django **6.0.11**, Gunicorn (prod) |
 | **API** | Django REST Framework, drf-spectacular (OpenAPI) |
 | **Database** | PostgreSQL 16 |
 | **Admin UI** | django-unfold |
