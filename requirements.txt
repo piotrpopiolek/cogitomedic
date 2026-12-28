@@ -24,13 +24,13 @@ prometheus-client==0.24.1
 psycopg==3.3.2
 pycryptodome==3.23.0
 pydantic==2.12.5
-pypdf==6.21.4
+pypdf==7.4.2
 PyYAML==6.0.3
 python-dotenv==1.2.2
 requests==2.33.0
 sentry-sdk==2.53.0
 smsapi-client==2.9.6
-sqlparse==0.6.0
+sqlparse==0.6.1
 typing_extensions==4.15.0
 tzdata==2025.3
 uritemplate==4.2.0
